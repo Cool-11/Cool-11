@@ -2,7 +2,7 @@
 
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <a href="https://github.com/Cool-11">
-  <img src="https://readme-typing-svg.demolab.com/?lines=%E6%8A%8A%E3%80%8CAI+%E8%BE%93%E5%87%BA%E5%A5%BD%E4%B8%8D%E5%A5%BD%E3%80%8D%E5%8F%98%E6%88%90%E5%8F%AF%E5%A4%8D%E6%A0%B8%E7%9A%84%E5%88%A4%E6%96%AD%E9%A2%98;Agent+Evaluation+%C2%B7+Harness+Engineering;%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%87%BA%E8%BA%AB%EF%BC%8C%E7%8E%B0%E5%9C%A8%E7%BB%99+AI+%E6%8C%91%E9%94%99;IoT+Engineering+%40+%E6%B7%B1%E5%9C%B3%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6&font=monospace&weight=500&size=22&duration=3500&pause=1200&color=2F81F7&vCenter=true&width=600&height=50" alt="把「AI 输出好不好」变成可复核的判断题" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=%E6%8A%8A%E3%80%8CAI+%E8%BE%93%E5%87%BA%E5%A5%BD%E4%B8%8D%E5%A5%BD%E3%80%8D%E5%8F%98%E6%88%90%E5%8F%AF%E5%A4%8D%E6%A0%B8%E7%9A%84%E5%88%A4%E6%96%AD%E9%A2%98;Agent+Evaluation+%C2%B7+Harness+Engineering;%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%87%BA%E8%BA%AB%EF%BC%8C%E7%8E%B0%E5%9C%A8%E7%BB%99+AI+%E6%8C%91%E9%94%99;IoT+Engineering+%40+%E6%B7%B1%E5%9C%B3%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6&font=sans-serif&weight=500&size=22&duration=3500&pause=1200&color=2F81F7&vCenter=true&width=600&height=50" alt="把「AI 输出好不好」变成可复核的判断题" />
 </a>
 
 # 黄钧锶 · JunSi Huang
@@ -11,13 +11,17 @@
 
 把「AI 输出好不好」变成可复核的判断题，而不是主观印象。
 
-<p>
-  <a href="https://github.com/Cool-11?tab=followers"><img alt="Follow" src="https://img.shields.io/github/followers/Cool-11?label=Follow&style=flat-square&color=2F81F7" /></a>
-  <a href="https://github.com/Cool-11/harness-competitor-eval"><img alt="harness-competitor-eval stars" src="https://img.shields.io/github/stars/Cool-11/harness-competitor-eval?label=harness-competitor-eval&style=flat-square&color=2F81F7" /></a>
-  <a href="https://github.com/Cool-11/duifenyi-auto-sign"><img alt="duifenyi-auto-sign stars" src="https://img.shields.io/github/stars/Cool-11/duifenyi-auto-sign?label=duifenyi-auto-sign&style=flat-square&color=2F81F7" /></a>
-</p>
+<br/>
+
+<a href="https://github.com/Cool-11?tab=followers"><img alt="Follow" src="https://img.shields.io/github/followers/Cool-11?label=Follow&style=social" /></a>
+&nbsp;
+<a href="https://github.com/Cool-11/harness-competitor-eval"><img alt="Star harness-competitor-eval" src="https://img.shields.io/github/stars/Cool-11/harness-competitor-eval?style=social" /></a>
+&nbsp;
+<a href="https://github.com/Cool-11/duifenyi-auto-sign"><img alt="Star duifenyi-auto-sign" src="https://img.shields.io/github/stars/Cool-11/duifenyi-auto-sign?style=social" /></a>
 
 </div>
+
+<br/>
 
 ---
 
@@ -34,61 +38,91 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cool-11/harness-competitor-eval"><b>harness-competitor-eval</b></a><br/>
-      <sub>五款 Agent 产品的 Harness 竞品评测。评 Harness（执行层），不评模型排行。<br/><br/>
-      49 题题库 · 证据分级 A/B/C · 全量现场记录<br/>
+    <td width="48%" valign="top">
+      <a href="https://github.com/Cool-11/harness-competitor-eval"><b>harness-competitor-eval</b></a>
+      &nbsp;<img alt="评测工程" src="https://img.shields.io/badge/%E8%AF%84%E6%B5%8B%E5%B7%A5%E7%A8%8B-2F81F7?style=flat" /><br/>
+      五款 Agent 产品的 Harness 竞品评测，评执行层，不评模型排行。<br/>
+      <sub>49 题题库 · 证据分级 A/B/C · 全量现场记录<br/>
       S06 单题试点 5/5 ｜ S11 作者复判 exact 90%、加权 κ 0.95 ｜ 远端干净检出复算 6 条命令全通过</sub><br/><br/>
-      <a href="https://github.com/Cool-11/harness-competitor-eval"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" /></a>
-      <img alt="agent-evaluations" src="https://img.shields.io/badge/agent--evaluations-2F81F7?style=flat-square" />
-      <img alt="harness-engineering" src="https://img.shields.io/badge/harness--engineering-8957E5?style=flat-square" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&logoColor=white&style=flat" />
+      <img alt="agent-evaluations" src="https://img.shields.io/badge/agent--evaluations-30363D?style=flat" />
+      <img alt="harness-engineering" src="https://img.shields.io/badge/harness--engineering-30363D?style=flat" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cool-11/agent-travel-planner"><b>agent-travel-planner</b></a><br/>
-      <sub>多 Agent 旅行规划助手，基于 Datawhale hello-agents 第十三章扩展。<br/><br/>
-      FastAPI + Vue3 + 高德 MCP，景点 / 天气 / 酒店 / 行程四类任务分工<br/>
+    <td width="4%"></td>
+    <td width="48%" valign="top">
+      <a href="https://github.com/Cool-11/agent-travel-planner"><b>agent-travel-planner</b></a>
+      &nbsp;<img alt="Agent 应用" src="https://img.shields.io/badge/Agent%20%E5%BA%94%E7%94%A8-2F81F7?style=flat" /><br/>
+      多 Agent 旅行规划助手，基于 Datawhale hello-agents 第十三章扩展。<br/>
+      <sub>FastAPI + Vue3 + 高德 MCP，景点 / 天气 / 酒店 / 行程四类任务分工<br/>
       规划失败时返回兜底行程；配套成功率 / 完成率 / 幻觉率的评测方案</sub><br/><br/>
-      <a href="https://github.com/Cool-11/agent-travel-planner"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" /></a>
-      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square" />
-      <img alt="Vue3" src="https://img.shields.io/badge/Vue3-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
-      <img alt="MCP" src="https://img.shields.io/badge/MCP-2F81F7?style=flat-square" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&logoColor=white&style=flat" />
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-30363D?logo=fastapi&logoColor=white&style=flat" />
+      <img alt="Vue3" src="https://img.shields.io/badge/Vue3-30363D?logo=vuedotjs&logoColor=white&style=flat" />
+      <img alt="MCP" src="https://img.shields.io/badge/MCP-30363D?style=flat" />
     </td>
   </tr>
+  <tr><td colspan="3"><br/></td></tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cool-11/ai-npc-town"><b>ai-npc-town</b></a><br/>
-      <sub>多 NPC 赛博小镇：每个 NPC 是独立 Agent，基于 Datawhale hello-agents 第十五章扩展。<br/><br/>
-      独立个性 prompt ｜ 短期记忆 + Qdrant 长期记忆<br/>
+    <td width="48%" valign="top">
+      <a href="https://github.com/Cool-11/ai-npc-town"><b>ai-npc-town</b></a>
+      &nbsp;<img alt="Agent 应用" src="https://img.shields.io/badge/Agent%20%E5%BA%94%E7%94%A8-2F81F7?style=flat" /><br/>
+      多 NPC 赛博小镇，每个 NPC 是独立 Agent，基于 Datawhale hello-agents 第十五章扩展。<br/>
+      <sub>独立个性 prompt ｜ 短期记忆 + Qdrant 长期记忆<br/>
       5 档好感度 ｜ 按日落盘的对话日志</sub><br/><br/>
-      <a href="https://github.com/Cool-11/ai-npc-town"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" /></a>
-      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square" />
-      <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-DC382D?style=flat-square" />
-      <img alt="Godot" src="https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white&style=flat-square" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&logoColor=white&style=flat" />
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-30363D?logo=fastapi&logoColor=white&style=flat" />
+      <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-30363D?logo=qdrant&logoColor=white&style=flat" />
+      <img alt="Godot" src="https://img.shields.io/badge/Godot-30363D?logo=godotengine&logoColor=white&style=flat" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cool-11/rag-optimization-log"><b>rag-optimization-log</b></a><br/>
-      <sub>跟随 Datawhale all-in-rag 的学习与优化实验记录（进行中）。<br/><br/>
-      目标是把 chunking、hybrid search、rerank 做成前后对比的 benchmark<br/>
+    <td width="4%"></td>
+    <td width="48%" valign="top">
+      <a href="https://github.com/Cool-11/rag-optimization-log"><b>rag-optimization-log</b></a>
+      &nbsp;<img alt="学习记录" src="https://img.shields.io/badge/%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95-2F81F7?style=flat" /><br/>
+      跟随 Datawhale all-in-rag 的学习与优化实验记录（进行中）。<br/>
+      <sub>目标：把 chunking、hybrid search、rerank 做成前后对比的 benchmark<br/>
       现状：完成第一章，优化日志待填充</sub><br/><br/>
-      <a href="https://github.com/Cool-11/rag-optimization-log"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" /></a>
-      <img alt="RAG" src="https://img.shields.io/badge/RAG-8957E5?style=flat-square" />
-      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&logoColor=white&style=flat" />
+      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-30363D?logo=langchain&logoColor=white&style=flat" />
+      <img alt="RAG" src="https://img.shields.io/badge/RAG-30363D?style=flat" />
     </td>
   </tr>
 </table>
 
 ## 🛠️ Toolbox
 
-**Agent 评测** — 题库设计 · 冻结判分 · LLM-as-a-Judge · 失败归因 · 负控制复核
+**Agent 评测**<br/>
+<img alt="题库设计" src="https://img.shields.io/badge/%E9%A2%98%E5%BA%93%E8%AE%BE%E8%AE%A1-30363D?style=flat" />
+<img alt="冻结判分" src="https://img.shields.io/badge/%E5%86%BB%E7%BB%93%E5%88%A4%E5%88%86-30363D?style=flat" />
+<img alt="LLM-as-a-Judge" src="https://img.shields.io/badge/LLM--as--a--Judge-30363D?style=flat" />
+<img alt="失败归因" src="https://img.shields.io/badge/%E5%A4%B1%E8%B4%A5%E5%BD%92%E5%9B%A0-30363D?style=flat" />
+<img alt="负控制复核" src="https://img.shields.io/badge/%E8%B4%9F%E6%8E%A7%E5%88%B6%E5%A4%8D%E6%A0%B8-30363D?style=flat" />
 
-**Agent 开发** — `Python` `FastAPI` `MCP` `RAG` `Qdrant` `Vue3 / TypeScript` `Godot`
+**Agent 开发**<br/>
+<img alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&logoColor=white&style=flat" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-30363D?logo=fastapi&logoColor=white&style=flat" />
+<img alt="MCP" src="https://img.shields.io/badge/MCP-30363D?style=flat" />
+<img alt="RAG" src="https://img.shields.io/badge/RAG-30363D?style=flat" />
+<img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-30363D?logo=qdrant&logoColor=white&style=flat" />
+<img alt="Vue3" src="https://img.shields.io/badge/Vue3-30363D?logo=vuedotjs&logoColor=white&style=flat" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30363D?logo=typescript&logoColor=white&style=flat" />
+<img alt="Godot" src="https://img.shields.io/badge/Godot-30363D?logo=godotengine&logoColor=white&style=flat" />
 
-**嵌入式** — `C` `C++` `ESP32` `STM32` `星闪 SLE`
+**嵌入式**<br/>
+<img alt="C" src="https://img.shields.io/badge/C-30363D?logo=c&logoColor=white&style=flat" />
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-30363D?logo=cplusplus&logoColor=white&style=flat" />
+<img alt="ESP32" src="https://img.shields.io/badge/ESP32-30363D?logo=espressif&logoColor=white&style=flat" />
+<img alt="STM32" src="https://img.shields.io/badge/STM32-30363D?logo=stmicroelectronics&logoColor=white&style=flat" />
+<img alt="星闪 SLE" src="https://img.shields.io/badge/%E6%98%9F%E9%97%AA%20SLE-30363D?style=flat" />
 
 ## 📫 Contact
 
-- 📧 <a href="mailto:202500201013@stumail.sztu.edu.cn">202500201013@stumail.sztu.edu.cn</a>
-- 💬 欢迎聊 **Agent 评测**、**Harness 工程**、**失败归因**，或直接开 [Issue](https://github.com/Cool-11/harness-competitor-eval/issues) 复核我的任意一条结论
+<a href="mailto:202500201013@stumail.sztu.edu.cn"><img alt="Email" src="https://img.shields.io/badge/Email-202500201013%40stumail.sztu.edu.cn-2F81F7?style=flat&logo=gmail&logoColor=white" /></a>
+&nbsp;
+<a href="https://github.com/Cool-11/harness-competitor-eval/issues"><img alt="Open an Issue" src="https://img.shields.io/badge/Open%20an%20Issue-2F81F7?style=flat&logo=github&logoColor=white" /></a>
+
+<br/>
+
+欢迎聊 **Agent 评测**、**Harness 工程**、**失败归因**，或直接开 Issue 复核我的任意一条结论。
 
 ---
 

@@ -1,5 +1,12 @@
 <div align="center">
 
+<!-- Big headline via Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
+<a href="https://github.com/Cool-11">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hello%2C+I+am+Cool&font=sans-serif&weight=700&size=64&duration=1&pause=99999&color=2EA043&vCenter=true&width=640&height=90" alt="Hello, I am Cool" />
+</a>
+
+<br/>
+
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <a href="https://github.com/Cool-11">
   <img src="https://readme-typing-svg.demolab.com/?lines=%E6%8A%8A%E3%80%8CAI+%E8%BE%93%E5%87%BA%E5%A5%BD%E4%B8%8D%E5%A5%BD%E3%80%8D%E5%8F%98%E6%88%90%E5%8F%AF%E5%A4%8D%E6%A0%B8%E7%9A%84%E5%88%A4%E6%96%AD%E9%A2%98;Agent+Evaluation+%C2%B7+Harness+Engineering;%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%87%BA%E8%BA%AB%EF%BC%8C%E7%8E%B0%E5%9C%A8%E7%BB%99+AI+%E6%8C%91%E9%94%99;IoT+Engineering+%40+%E6%B7%B1%E5%9C%B3%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6&font=sans-serif&weight=500&size=22&duration=3500&pause=1200&color=2F81F7&vCenter=true&width=600&height=50" alt="把「AI 输出好不好」变成可复核的判断题" />

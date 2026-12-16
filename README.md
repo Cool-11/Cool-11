@@ -1,6 +1,8 @@
 <div align="center">
 
-<h1>Hello, I am <a href="https://github.com/Cool-11">Cool</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40" alt="wave" /></h1>
+<a href="https://github.com/Cool-11">
+  <img src="hello.svg" width="640" alt="Hello, I am Cool 👋" />
+</a>
 
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <a href="https://github.com/Cool-11">
